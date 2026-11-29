@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 61** · 0 wishes granted for 0 people · 58 messages in a bottle · 137 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 62** · 0 wishes granted for 0 people · 59 messages in a bottle · 139 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## November 2026
+
+### <img src="world/sprites/w60.svg" width="40" height="40" alt=""> Day 62 · A little rocking horse
+
+<sub>29 Nov 2026 · a message in a bottle from the islanders</sub>
+
+> A little wooden rocking horse stands in the grass with a red saddle. When the wind blows it rocks all by itself, and the squirrel rides along.
 
 ### <img src="world/sprites/w59.svg" width="40" height="40" alt=""> Day 61 · A little blue teapot
 
