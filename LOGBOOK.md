@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 62** · 0 wishes granted for 0 people · 59 messages in a bottle · 139 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 63** · 0 wishes granted for 0 people · 60 messages in a bottle · 141 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## November 2026
+
+### <img src="world/sprites/w61.svg" width="40" height="40" alt=""> Day 63 · A little bear cub
+
+<sub>30 Nov 2026 · a message in a bottle from the islanders</sub>
+
+> A little bear cub sits in the quiet grass, too sleepy to find a cave. The owl keeps watch while she naps through the first cold night.
 
 ### <img src="world/sprites/w60.svg" width="40" height="40" alt=""> Day 62 · A little rocking horse
 
