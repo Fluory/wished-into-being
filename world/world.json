@@ -31,13 +31,13 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...........~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.......,...~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~......,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,...,,,,.~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~~....~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,.~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~.....~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~..,,,.,,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~...~.,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -131,7 +131,8 @@
     {"id":"w58","day":60,"kind":"creature","name":"A little green turtle","x":24,"y":35,"sprite":["................","................","................","................","................","................","................","................","................","......kkkkk.....",".....kgdgdgk....",".kk.kdgdgdgdk...",".kgkkgdgdgdgdk..",".kggkkkkkkkkkkk.","..kk.kgk...kgk..",".....kk.....kk.."]},
     {"id":"w59","day":61,"kind":"object","name":"A little blue teapot","x":23,"y":34,"sprite":["................","................","................","................","................",".......kk.......","......kbbk......","....kkkkkkkk....","...kbwbbbbbbkkk.",".k.kbwbbbbbbk.k.",".kkkbbbbbbbbk.k.","..kkbbbbbbbbkkk.","...kbbbbbbbbk...","...kbbbbbbbbk...","....kkkkkkkk....","...kkkkkkkkkk..."]},
     {"id":"w60","day":62,"kind":"object","name":"A little rocking horse","x":34,"y":30,"sprite":["................","................","................","................","...kk...........","..kuuk..........",".kukuuk.........",".kkkuuk.........","....kuukkkkkkk..","....kuurrruuuuk.",".....kuuuuuuuuk.",".....kukk..kkuk.",".....kuk....kuk.","..k..kuk....kuk.","...kkkkkkkkkkk..","................"]},
-    {"id":"w61","day":64,"kind":"creature","name":"A little bear cub","x":43,"y":30,"sprite":["................","................","................","...kk....kk.....","..kuuk..kuuk....","..kuuukkuuuk....","..kuuuuuuuuk....","..kuukuukuuk....","..kuueekeeuk....","...kuueeuuk.....","..kkuuuuuukk....",".kuukuuuukuuk...",".kuukuuuukuuk...",".kuukueeukuuk...","..kkkuuuukkk....","...kuuk.kuuk...."]}
+    {"id":"w61","day":64,"kind":"creature","name":"A little bear cub","x":43,"y":30,"sprite":["................","................","................","...kk....kk.....","..kuuk..kuuk....","..kuuukkuuuk....","..kuuuuuuuuk....","..kuukuukuuk....","..kuueekeeuk....","...kuueeuuk.....","..kkuuuuuukk....",".kuukuuuukuuk...",".kuukuuuukuuk...",".kuukueeukuuk...","..kkkuuuukkk....","...kuuk.kuuk...."]},
+    {"id":"w62","day":65,"kind":"building","name":"A gingerbread house","x":40,"y":28,"sprite":["................","................","................",".......kk.......","......kwwk......",".....kwuuwk.....","....kwuuuuwk....","...kwuuuuuuwk...","..kwwwwwwwwwwk..","...kuuuuuuuuk...","...kuyyuuuuuk...","...kuyyukkkuk...","...kuuuukukuk...","...krurukukrk...","...kuuuukukuk...","..kkkkkkkkkkkk.."]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -194,6 +195,7 @@
     {"day":60,"date":"2026-11-27","action":"bottle","element":"w58","title":"A little green turtle","lore":"A little green turtle walks very slowly from the shore to the lighthouse. She set out last spring and is quite sure she will arrive by summer.","source":"claude","land":[[42,30],[41,31]]},
     {"day":61,"date":"2026-11-28","action":"bottle","element":"w59","title":"A little blue teapot","lore":"A little blue teapot sits in the grass, still warm. On cold evenings the mouse and the robin share one cup of mint tea between them.","source":"claude","land":[[42,31],[40,32]]},
     {"day":62,"date":"2026-11-29","action":"bottle","element":"w60","title":"A little rocking horse","lore":"A little wooden rocking horse stands in the grass with a red saddle. When the wind blows it rocks all by itself, and the squirrel rides along.","source":"claude","land":[[41,32],[39,32]]},
-    {"day":64,"date":"2026-12-01","action":"bottle","element":"w61","title":"A little bear cub","lore":"A little bear cub sits in the quiet grass, too sleepy to find a cave. The owl keeps watch while she naps through the first cold night.","source":"claude","land":[[38,32],[43,30]]}
+    {"day":64,"date":"2026-12-01","action":"bottle","element":"w61","title":"A little bear cub","lore":"A little bear cub sits in the quiet grass, too sleepy to find a cave. The owl keeps watch while she naps through the first cold night.","source":"claude","land":[[38,32],[43,30]]},
+    {"day":65,"date":"2026-12-02","action":"bottle","element":"w62","title":"A gingerbread house","lore":"A small gingerbread house stands under a roof of frosting, and its one window glows warm when the snow comes down.","source":"claude","land":[[37,26],[37,32]]}
   ]
 }
