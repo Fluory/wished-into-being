@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 65** · 0 wishes granted for 0 people · 61 messages in a bottle · 143 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 66** · 0 wishes granted for 0 people · 62 messages in a bottle · 145 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w63.svg" width="40" height="40" alt=""> Day 66 · A lone candle
+
+<sub>3 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A single candle burns in a green holder, and its small flame never seems to shrink through the long winter night.
 
 ### <img src="world/sprites/w62.svg" width="40" height="40" alt=""> Day 65 · A gingerbread house
 
