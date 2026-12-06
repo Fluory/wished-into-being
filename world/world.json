@@ -31,10 +31,10 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.......,,,..~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.......,,,,.~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~......,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,.~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~......~~~~~~~~~~~~~~~~~~~~~",
@@ -135,7 +135,8 @@
     {"id":"w62","day":65,"kind":"building","name":"A gingerbread house","x":40,"y":28,"sprite":["................","................","................",".......kk.......","......kwwk......",".....kwuuwk.....","....kwuuuuwk....","...kwuuuuuuwk...","..kwwwwwwwwwwk..","...kuuuuuuuuk...","...kuyyuuuuuk...","...kuyyukkkuk...","...kuuuukukuk...","...krurukukrk...","...kuuuukukuk...","..kkkkkkkkkkkk.."]},
     {"id":"w63","day":66,"kind":"light","name":"A lone candle","x":41,"y":32,"sprite":["................","................",".......y........","......yoy.......","......yoy.......",".......o........",".......k........","......kwwk......","......kwwk......","......kwek......","......kwwk......","......kwwk......","......kwek......","....kkkwwkkk....","....kddddddk....",".....kkkkkk....."]},
     {"id":"w64","day":67,"kind":"creature","name":"A small penguin","x":23,"y":30,"sprite":["................","................","................","................","......kkkk......",".....kkkkkk.....",".....kwkkwk.....",".....kkookk.....","....kkkwwkkk....","....kkwwwwkk....","...kkkwwwwkkk...","...k.kwwwwk.k...",".....kwwwwk.....",".....kwwwwk.....","......kwwk......",".....oo..oo....."]},
-    {"id":"w65","day":68,"kind":"plant","name":"A little star fir","x":40,"y":30,"sprite":[".......y........","......yyy.......",".......g........","......ggg.......",".....gggdg......","......ggg.......",".....ggdggg.....","....gggggdgg....",".....ggggggg....","....ggdggggdg...","...gggggdggggg..","....ggggggggg...","..gggdggggdggg..",".......uu.......",".......uu.......","......uuuu......"]}
+    {"id":"w65","day":68,"kind":"plant","name":"A little star fir","x":40,"y":30,"sprite":[".......y........","......yyy.......",".......g........","......ggg.......",".....gggdg......","......ggg.......",".....ggdggg.....","....gggggdgg....",".....ggggggg....","....ggdggggdg...","...gggggdggggg..","....ggggggggg...","..gggdggggdggg..",".......uu.......",".......uu.......","......uuuu......"]},
+    {"id":"w66","day":69,"kind":"creature","name":"A small owl","x":38,"y":26,"sprite":["................","................","................",".....k....k.....",".....kkkkkk.....","....kuuuuuuk....","....kyykkyyk....","....kykkkkyk....","....kuuoouuk....","...kuueeeeuuk...","...kuueeeeuuk...","...kuueeeeuuk...","....kuueeuuk....",".....kkkkkk.....","..uuuuoouoouuu..","....uu....uu...."]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -202,6 +203,7 @@
     {"day":65,"date":"2026-12-02","action":"bottle","element":"w62","title":"A gingerbread house","lore":"A small gingerbread house stands under a roof of frosting, and its one window glows warm when the snow comes down.","source":"claude","land":[[37,26],[37,32]]},
     {"day":66,"date":"2026-12-03","action":"bottle","element":"w63","title":"A lone candle","lore":"A single candle burns in a green holder, and its small flame never seems to shrink through the long winter night.","source":"claude","land":[[38,26],[39,26]]},
     {"day":67,"date":"2026-12-04","action":"bottle","element":"w64","title":"A small penguin","lore":"A small penguin waddles along the cold shore at dusk and stands very still whenever the first snow begins to fall.","source":"claude","land":[[43,31],[42,32]]},
-    {"day":68,"date":"2026-12-05","action":"bottle","element":"w65","title":"A little star fir","lore":"A little fir grows where the wind is quiet, and a small golden star shines at its very top every night.","source":"claude","land":[[42,28],[41,27]]}
+    {"day":68,"date":"2026-12-05","action":"bottle","element":"w65","title":"A little star fir","lore":"A little fir grows where the wind is quiet, and a small golden star shines at its very top every night.","source":"claude","land":[[42,28],[41,27]]},
+    {"day":69,"date":"2026-12-06","action":"bottle","element":"w66","title":"A small owl","lore":"A small owl sits on a low branch with bright yellow eyes and watches the island sleep through the long winter night.","source":"claude","land":[[40,26],[43,29]]}
   ]
 }
