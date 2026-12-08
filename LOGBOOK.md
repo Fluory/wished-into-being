@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 70** · 0 wishes granted for 0 people · 66 messages in a bottle · 153 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 71** · 0 wishes granted for 0 people · 67 messages in a bottle · 155 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w68.svg" width="40" height="40" alt=""> Day 71 · A mug of cocoa
+
+<sub>8 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A red mug of cocoa waits on a flat stone, and it is still warm and steaming whenever someone comes in from the cold.
 
 ### <img src="world/sprites/w67.svg" width="40" height="40" alt=""> Day 70 · A snow hare
 
