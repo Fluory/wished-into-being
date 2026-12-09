@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 71** · 0 wishes granted for 0 people · 67 messages in a bottle · 155 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 72** · 0 wishes granted for 0 people · 68 messages in a bottle · 157 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w69.svg" width="40" height="40" alt=""> Day 72 · A young deer
+
+<sub>9 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A young deer with small antlers and pale spots walks the quiet paths at first light and leaves tiny tracks in the snow.
 
 ### <img src="world/sprites/w68.svg" width="40" height="40" alt=""> Day 71 · A mug of cocoa
 
