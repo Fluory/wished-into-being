@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 72** · 0 wishes granted for 0 people · 68 messages in a bottle · 157 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 73** · 0 wishes granted for 0 people · 69 messages in a bottle · 159 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w70.svg" width="40" height="40" alt=""> Day 73 · A stack of firewood
+
+<sub>10 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A neat stack of firewood waits in a sheltered spot, split and dry, ready for the coldest nights of the year.
 
 ### <img src="world/sprites/w69.svg" width="40" height="40" alt=""> Day 72 · A young deer
 
