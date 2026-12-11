@@ -31,11 +31,11 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~.........,,,,..~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.....~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~.........,,,,,.~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~....,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,,.~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~.......~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -140,7 +140,8 @@
     {"id":"w67","day":70,"kind":"creature","name":"A snow hare","x":37,"y":32,"sprite":["................",".....kk.kk......","....kwwkwwk.....","....kwpkwpk.....","....kwpkwpk.....","....kwwkwwk.....","....kwwwwwwk....","...kwwkwwkwwk...","...kwwwwwwwwk...","...kwwwpwwwwk...","....kkwwwwwwkk..","....kwwwwwwwwwk.","...kwwwwwwwwwwk.","...kwwwwwwwwwk..","...kwwkkkkwwk...","....kk....kk...."]},
     {"id":"w68","day":71,"kind":"object","name":"A mug of cocoa","x":43,"y":32,"sprite":["................","................","......e..e......",".....e..e.......","......e..e......",".....e..e.......","................","...kkkkkkkk.....","...kuuuuuuk.....","...krrrrrrkkk...","...kwwwwwwk.k...","...krrrrrrk.k...","...krrrrrrkkk...","...krrrrrrk.....","....kkkkkk......","..kkkkkkkkkk...."]},
     {"id":"w69","day":72,"kind":"creature","name":"A young deer","x":39,"y":32,"sprite":["................","..u.u...........","..uuu...........","...u............","..kuuk..........",".kukuuk.........",".kkuuuk.........","..kuuuukkkkkkk..","...kuuuuuuuuuuk.","...kuuuwuuwuuuk.","...kuuuuuuuuuk..","....kuuuuuuuk...","....kuk...kuk...","....kuk...kuk...","....kuk...kuk...","....kkk...kkk..."]},
-    {"id":"w70","day":73,"kind":"object","name":"A stack of firewood","x":42,"y":27,"sprite":["................","................","................","................","................","................","................","......uuu.......","......uwu.......","......uuu.......","....uuu.uuu.....","....uwu.uwu.....","....uuu.uuu.....","..uuu.uuu.uuu...","..uwu.uwu.uwu...","..uuu.uuu.uuu..."]}
+    {"id":"w70","day":73,"kind":"object","name":"A stack of firewood","x":42,"y":27,"sprite":["................","................","................","................","................","................","................","......uuu.......","......uwu.......","......uuu.......","....uuu.uuu.....","....uwu.uwu.....","....uuu.uuu.....","..uuu.uuu.uuu...","..uwu.uwu.uwu...","..uuu.uuu.uuu..."]},
+    {"id":"w71","day":74,"kind":"object","name":"A bird feeder","x":45,"y":30,"sprite":["................",".......ww.......",".....wwwwww.....","....kkkkkkkk....","...krrrrrrrrk...","....kuuuuuuk....","....kukkkkuk....","....kukeekuk....","....kuuuuuuk....","...kkkkkkkkkk...",".......uu.......",".......uu.......",".......uu.......",".......uu.......","......uuuu......",".....kkkkkk....."]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -212,6 +213,7 @@
     {"day":70,"date":"2026-12-07","action":"bottle","element":"w67","title":"A snow hare","lore":"A white hare sits so still in the snow that only its pink ears show where it hides each morning.","source":"claude","land":[[44,30],[44,31]]},
     {"day":71,"date":"2026-12-08","action":"bottle","element":"w68","title":"A mug of cocoa","lore":"A red mug of cocoa waits on a flat stone, and it is still warm and steaming whenever someone comes in from the cold.","source":"claude","land":[[43,32],[29,27]]},
     {"day":72,"date":"2026-12-09","action":"bottle","element":"w69","title":"A young deer","lore":"A young deer with small antlers and pale spots walks the quiet paths at first light and leaves tiny tracks in the snow.","source":"claude","land":[[44,29],[43,28]]},
-    {"day":73,"date":"2026-12-10","action":"bottle","element":"w70","title":"A stack of firewood","lore":"A neat stack of firewood waits in a sheltered spot, split and dry, ready for the coldest nights of the year.","source":"claude","land":[[28,27],[42,27]]}
+    {"day":73,"date":"2026-12-10","action":"bottle","element":"w70","title":"A stack of firewood","lore":"A neat stack of firewood waits in a sheltered spot, split and dry, ready for the coldest nights of the year.","source":"claude","land":[[28,27],[42,27]]},
+    {"day":74,"date":"2026-12-11","action":"bottle","element":"w71","title":"A bird feeder","lore":"A little bird feeder with a red roof stands on a wooden post, and there are always a few seeds left inside for winter birds.","source":"claude","land":[[41,26],[45,30]]}
   ]
 }
