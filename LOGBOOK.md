@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 77** · 0 wishes granted for 0 people · 73 messages in a bottle · 167 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 78** · 0 wishes granted for 0 people · 74 messages in a bottle · 169 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w75.svg" width="40" height="40" alt=""> Day 78 · A sleepy hedgehog
+
+<sub>15 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A hedgehog sleeps under a pile of leaves all winter and only turns over once when the first snow falls.
 
 ### <img src="world/sprites/w74.svg" width="40" height="40" alt=""> Day 77 · A single ice skate
 
