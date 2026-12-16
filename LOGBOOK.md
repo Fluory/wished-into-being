@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 78** · 0 wishes granted for 0 people · 74 messages in a bottle · 169 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 79** · 0 wishes granted for 0 people · 75 messages in a bottle · 171 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w76.svg" width="40" height="40" alt=""> Day 79 · A candy cane
+
+<sub>16 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A striped candy cane stands in the snow like a small walking stick, and it smells of peppermint all through December.
 
 ### <img src="world/sprites/w75.svg" width="40" height="40" alt=""> Day 78 · A sleepy hedgehog
 

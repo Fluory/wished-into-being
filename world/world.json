@@ -31,9 +31,9 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.....~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~...........,,,,,..~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~..,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~......~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~............,,,,,,.~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,,,.~~~~~~~~~~~~~~~~~~",
@@ -145,7 +145,8 @@
     {"id":"w72","day":75,"kind":"plant","name":"A giant pinecone","x":41,"y":29,"sprite":["................",".......d........","......dgd.......",".......u........","......kuk.......",".....kuuuk......","....kunuunk.....","....kuuuuuk.....","...kunuunuuk....","...kuuuuuuuk....","...kuunuunuk....","....kuuuuuk.....","....kunuunk.....",".....kuuuk......","......kuk.......",".......k........"]},
     {"id":"w73","day":76,"kind":"object","name":"A lost red mitten","x":25,"y":33,"sprite":["................","................","......kkkk......",".....krrrrk.....","....krrrrrrk....","....krrrrrrk.kk.","....krrrrrrkkrk.","....krrrrrrkrrk.","....krrrrrrrrk..","....krrrrrrrk...","....krrrrrrk....","....krrrrrrk....","....kwwwwwwk....","....kwwwwwwk....","....kwwwwwwk....","....kkkkkkkk...."]},
     {"id":"w74","day":77,"kind":"object","name":"A single ice skate","x":37,"y":26,"sprite":["................","................","................","....kkkk........","....kwwk........","....kwrk........","....kwwk........","....kwrk........","....kwwk........","....kwwwkkkk....","....kwwwwwwwk...","....kwwwwwwwwk..","....kkkkkkkkkk..",".....e.....e....","...eeeeeeeeeee..","....kkkkkkkkk..."]},
-    {"id":"w75","day":78,"kind":"creature","name":"A sleepy hedgehog","x":44,"y":28,"sprite":["................","................","................","................","................","................",".......k.k.k....",".....k.knknkk...","....kknnnnnnnk..","...kknunununnk..","...knnnnnnnnnnk.","..kunnunnunnnnk.",".kuuknnnnnnnnnk.",".kkuuuuuuuuuuuk.",".kkuuuuuuuuuk...","...kk.kk..kk...."]}
+    {"id":"w75","day":78,"kind":"creature","name":"A sleepy hedgehog","x":44,"y":28,"sprite":["................","................","................","................","................","................",".......k.k.k....",".....k.knknkk...","....kknnnnnnnk..","...kknunununnk..","...knnnnnnnnnnk.","..kunnunnunnnnk.",".kuuknnnnnnnnnk.",".kkuuuuuuuuuuuk.",".kkuuuuuuuuuk...","...kk.kk..kk...."]},
+    {"id":"w76","day":79,"kind":"object","name":"A candy cane","x":35,"y":27,"sprite":["................","......kkkk......",".....krwwrk.....","....kwrk.kwk....","....krwk.krk....","....kwrk..k.....","....krwk........","....kwrk........","....krwk........","....kwrk........","....krwk........","....kwrk........","....krwk........","....kwrk........","....krwk........","....kkkk........"]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -222,6 +223,7 @@
     {"day":75,"date":"2026-12-12","action":"bottle","element":"w72","title":"A giant pinecone","lore":"A pinecone as big as a lantern lies under the trees, and nobody can say which tree was tall enough to drop it.","source":"claude","land":[[45,31],[27,27]]},
     {"day":76,"date":"2026-12-13","action":"bottle","element":"w73","title":"A lost red mitten","lore":"A red mitten with a white cuff lies in the snow, still warm, as if someone took it off a moment ago.","source":"claude","land":[[44,32],[45,29]]},
     {"day":77,"date":"2026-12-14","action":"bottle","element":"w74","title":"A single ice skate","lore":"A white ice skate with red laces waits by the frozen shore, and its partner has not been found yet.","source":"claude","land":[[44,28],[26,27]]},
-    {"day":78,"date":"2026-12-15","action":"bottle","element":"w75","title":"A sleepy hedgehog","lore":"A hedgehog sleeps under a pile of leaves all winter and only turns over once when the first snow falls.","source":"claude","land":[[43,27],[46,30]]}
+    {"day":78,"date":"2026-12-15","action":"bottle","element":"w75","title":"A sleepy hedgehog","lore":"A hedgehog sleeps under a pile of leaves all winter and only turns over once when the first snow falls.","source":"claude","land":[[43,27],[46,30]]},
+    {"day":79,"date":"2026-12-16","action":"bottle","element":"w76","title":"A candy cane","lore":"A striped candy cane stands in the snow like a small walking stick, and it smells of peppermint all through December.","source":"claude","land":[[25,27],[42,26]]}
   ]
 }
