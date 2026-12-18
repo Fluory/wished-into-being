@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 80** · 0 wishes granted for 0 people · 76 messages in a bottle · 173 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 81** · 0 wishes granted for 0 people · 77 messages in a bottle · 175 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w78.svg" width="40" height="40" alt=""> Day 81 · A holly wreath
+
+<sub>18 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A round green wreath with a red bow leans against a stone, and it stays fresh no matter how cold the nights become.
 
 ### <img src="world/sprites/w77.svg" width="40" height="40" alt=""> Day 80 · A wrapped gift
 
