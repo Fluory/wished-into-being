@@ -32,12 +32,12 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~......~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~............,,,,,,.~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,..~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~............,,,,,,..~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,,,..~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~........~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,,,,.~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~.........~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~..,,,.,,,,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~...~.,..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -148,7 +148,8 @@
     {"id":"w75","day":78,"kind":"creature","name":"A sleepy hedgehog","x":44,"y":28,"sprite":["................","................","................","................","................","................",".......k.k.k....",".....k.knknkk...","....kknnnnnnnk..","...kknunununnk..","...knnnnnnnnnnk.","..kunnunnunnnnk.",".kuuknnnnnnnnnk.",".kkuuuuuuuuuuuk.",".kkuuuuuuuuuk...","...kk.kk..kk...."]},
     {"id":"w76","day":79,"kind":"object","name":"A candy cane","x":35,"y":27,"sprite":["................","......kkkk......",".....krwwrk.....","....kwrk.kwk....","....krwk.krk....","....kwrk..k.....","....krwk........","....kwrk........","....krwk........","....kwrk........","....krwk........","....kwrk........","....krwk........","....kwrk........","....krwk........","....kkkk........"]},
     {"id":"w77","day":80,"kind":"object","name":"A wrapped gift","x":40,"y":31,"sprite":["................","................","................",".....kk..kk.....","....kwwkkwwk....",".....kwwwwk.....","...kkkkwwkkkkk..","...krrrwwrrrrk..","...kkkkwwkkkkk..","....krrwwrrrk...","....krrwwrrrk...","....kwwwwwwwk...","....krrwwrrrk...","....krrwwrrrk...","....krrwwrrrk...","....kkkkkkkkk..."]},
-    {"id":"w78","day":81,"kind":"plant","name":"A holly wreath","x":34,"y":29,"sprite":["................","................",".....kkkkkk.....","....kgdggdgk....","...kgdgkkgdgk...","..kgdgk..kgdgk..","..kggk....kggk..","..kdgk....kgdk..","..kgdk....kdgk..","..kggk....kggk..","..kgdgk..kgdgk..","...kgdgkkgrrrk..","....kggdgrrrk...",".....kkkkrkrk...",".........rk.rk..",".........kk.kk.."]}
+    {"id":"w78","day":81,"kind":"plant","name":"A holly wreath","x":34,"y":29,"sprite":["................","................",".....kkkkkk.....","....kgdggdgk....","...kgdgkkgdgk...","..kgdgk..kgdgk..","..kggk....kggk..","..kdgk....kgdk..","..kgdk....kdgk..","..kggk....kggk..","..kgdgk..kgdgk..","...kgdgkkgrrrk..","....kggdgrrrk...",".....kkkkrkrk...",".........rk.rk..",".........kk.kk.."]},
+    {"id":"w79","day":82,"kind":"object","name":"A golden bell","x":25,"y":27,"sprite":["................","................","................",".......rr.......","......r..r......",".......kk.......","......kyyk......",".....kyyyyk.....",".....kyoyyk.....",".....kyoyyk.....","....kyyoyyyk....","....kyyyyyyk....","...kyyyyyyyyk...","...kkkkkkkkkk...","......kook......",".......kk......."]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -228,6 +229,7 @@
     {"day":78,"date":"2026-12-15","action":"bottle","element":"w75","title":"A sleepy hedgehog","lore":"A hedgehog sleeps under a pile of leaves all winter and only turns over once when the first snow falls.","source":"claude","land":[[43,27],[46,30]]},
     {"day":79,"date":"2026-12-16","action":"bottle","element":"w76","title":"A candy cane","lore":"A striped candy cane stands in the snow like a small walking stick, and it smells of peppermint all through December.","source":"claude","land":[[25,27],[42,26]]},
     {"day":80,"date":"2026-12-17","action":"bottle","element":"w77","title":"A wrapped gift","lore":"A small red gift with a white ribbon sits on the island, and no one has opened it, because it is still too early.","source":"claude","land":[[46,29],[45,28]]},
-    {"day":81,"date":"2026-12-18","action":"bottle","element":"w78","title":"A holly wreath","lore":"A round green wreath with a red bow leans against a stone, and it stays fresh no matter how cold the nights become.","source":"claude","land":[[46,31],[47,30]]}
+    {"day":81,"date":"2026-12-18","action":"bottle","element":"w78","title":"A holly wreath","lore":"A round green wreath with a red bow leans against a stone, and it stays fresh no matter how cold the nights become.","source":"claude","land":[[46,31],[47,30]]},
+    {"day":82,"date":"2026-12-19","action":"bottle","element":"w79","title":"A golden bell","lore":"A small golden bell with a red ribbon rests in the snow and rings softly by itself whenever the wind turns cold.","source":"claude","land":[[45,32],[44,27]]}
   ]
 }
