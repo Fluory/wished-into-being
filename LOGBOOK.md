@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 82** · 0 wishes granted for 0 people · 78 messages in a bottle · 177 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 83** · 0 wishes granted for 0 people · 79 messages in a bottle · 179 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w80.svg" width="40" height="40" alt=""> Day 83 · A gingerbread man
+
+<sub>20 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A gingerbread man with white icing and red buttons stands by the path, and he always smells of cinnamon.
 
 ### <img src="world/sprites/w79.svg" width="40" height="40" alt=""> Day 82 · A golden bell
 
