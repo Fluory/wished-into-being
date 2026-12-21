@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 83** · 0 wishes granted for 0 people · 79 messages in a bottle · 179 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 84** · 0 wishes granted for 0 people · 80 messages in a bottle · 181 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w81.svg" width="40" height="40" alt=""> Day 84 · A white cat
+
+<sub>21 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A white cat with green eyes sits so still in the snow on the longest night that only its eyes give it away.
 
 ### <img src="world/sprites/w80.svg" width="40" height="40" alt=""> Day 83 · A gingerbread man
 
