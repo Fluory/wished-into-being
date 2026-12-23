@@ -29,8 +29,8 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,.~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,,.~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~............,,,,,,..~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~",
@@ -152,7 +152,8 @@
     {"id":"w79","day":82,"kind":"object","name":"A golden bell","x":25,"y":27,"sprite":["................","................","................",".......rr.......","......r..r......",".......kk.......","......kyyk......",".....kyyyyk.....",".....kyoyyk.....",".....kyoyyk.....","....kyyoyyyk....","....kyyyyyyk....","...kyyyyyyyyk...","...kkkkkkkkkk...","......kook......",".......kk......."]},
     {"id":"w80","day":83,"kind":"object","name":"A gingerbread man","x":45,"y":28,"sprite":["................","................","......kkkk......",".....kuuuuk.....",".....kkukuk.....",".....kuuuuk.....",".....kuwwuk.....","...kkkuuuukkk...","..kuwuuuuuuwuk..","...kkkuruukkk...",".....kuuuuk.....",".....kuruuk.....","....kuukkuuk....","...kuuk..kuuk...","...kwwk..kwwk...","...kkkk..kkkk..."]},
     {"id":"w81","day":84,"kind":"creature","name":"A white cat","x":40,"y":25,"sprite":["................","................","................","....k....k......","...kwk..kwk.....","...kwwkkwwk.....","...kwwwwwwk.....","...kwgwwgwk.....","...kwwwpwwk.....","....kwwwwk......","...kwwwwwwk.....","..kwwwwwwwwk....","..kwwwwwwwwk.kk.","..kwwwwwwwwkkwk.","..kwwkwwkwwwwk..","..kkkkkkkkkkk..."]},
-    {"id":"w82","day":85,"kind":"object","name":"A red bauble","x":36,"y":27,"sprite":["................","................",".......kk.......","......k..k......",".......kk.......","......keek......",".....kkkkkk.....","....krrrrrrk....","...krwrrrrrrk...","...krwrrrrrrk...","...krrrrrrrrk...","...kwwwwwwwwk...","...krrrrrrrrk...","....krrrrrrk....",".....krrrrk.....","......kkkk......"]}
+    {"id":"w82","day":85,"kind":"object","name":"A red bauble","x":36,"y":27,"sprite":["................","................",".......kk.......","......k..k......",".......kk.......","......keek......",".....kkkkkk.....","....krrrrrrk....","...krwrrrrrrk...","...krwrrrrrrk...","...krrrrrrrrk...","...kwwwwwwwwk...","...krrrrrrrrk...","....krrrrrrk....",".....krrrrk.....","......kkkk......"]},
+    {"id":"w83","day":86,"kind":"object","name":"A red stocking","x":47,"y":31,"sprite":["................","....kkkkkk......","....kwwwwk......","....kwwwwk......","....kkkkkk......","....krrrrk......","....krrrrk......","....krwrrk......","....krrrrk......","....krrrrk......","....krrrrkkkk...","....krrrrrrrrk..","....krrrrrrwrk..","....krrrrrrrrk..",".....krrrrrrk...","......kkkkkk...."]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -236,6 +237,7 @@
     {"day":82,"date":"2026-12-19","action":"bottle","element":"w79","title":"A golden bell","lore":"A small golden bell with a red ribbon rests in the snow and rings softly by itself whenever the wind turns cold.","source":"claude","land":[[45,32],[44,27]]},
     {"day":83,"date":"2026-12-20","action":"bottle","element":"w80","title":"A gingerbread man","lore":"A gingerbread man with white icing and red buttons stands by the path, and he always smells of cinnamon.","source":"claude","land":[[39,25],[38,25]]},
     {"day":84,"date":"2026-12-21","action":"bottle","element":"w81","title":"A white cat","lore":"A white cat with green eyes sits so still in the snow on the longest night that only its eyes give it away.","source":"claude","land":[[47,31],[40,25]]},
-    {"day":85,"date":"2026-12-22","action":"bottle","element":"w82","title":"A red bauble","lore":"A shiny red bauble has rolled into the snow, and on clear nights it reflects every star above the island.","source":"claude","land":[[46,32],[41,25]]}
+    {"day":85,"date":"2026-12-22","action":"bottle","element":"w82","title":"A red bauble","lore":"A shiny red bauble has rolled into the snow, and on clear nights it reflects every star above the island.","source":"claude","land":[[46,32],[41,25]]},
+    {"day":86,"date":"2026-12-23","action":"bottle","element":"w83","title":"A red stocking","lore":"A red stocking with a white cuff hangs from a low branch, still empty, waiting patiently for tomorrow night.","source":"claude","land":[[39,24],[40,24]]}
   ]
 }

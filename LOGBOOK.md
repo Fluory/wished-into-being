@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 85** · 0 wishes granted for 0 people · 81 messages in a bottle · 183 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 86** · 0 wishes granted for 0 people · 82 messages in a bottle · 185 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w83.svg" width="40" height="40" alt=""> Day 86 · A red stocking
+
+<sub>23 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A red stocking with a white cuff hangs from a low branch, still empty, waiting patiently for tomorrow night.
 
 ### <img src="world/sprites/w82.svg" width="40" height="40" alt=""> Day 85 · A red bauble
 
