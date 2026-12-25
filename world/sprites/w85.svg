@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="A toy train">
+<path fill="#1b1330" d="M2 5h2v1h-2zM2 6h2v1h-2zM1 7h4v1h-4zM8 7h5v1h-5zM1 8h1v1h-1zM4 8h1v1h-1zM8 8h1v1h-1zM12 8h1v1h-1zM1 9h1v1h-1zM4 9h5v1h-5zM12 9h1v1h-1zM1 10h1v1h-1zM12 10h1v1h-1zM1 11h1v1h-1zM12 11h2v1h-2zM1 12h1v1h-1zM13 12h1v1h-1zM1 13h13v1h-13zM2 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM2 15h3v1h-3zM6 15h3v1h-3zM10 15h3v1h-3z"/>
+<path fill="#9aa0b5" d="M3 14h1v1h-1zM7 14h1v1h-1zM11 14h1v1h-1z"/>
+<path fill="#d9534f" d="M2 8h2v1h-2zM9 8h3v1h-3zM2 9h2v1h-2zM9 9h1v1h-1zM11 9h1v1h-1zM2 10h10v1h-10zM2 11h10v1h-10zM3 12h10v1h-10z"/>
+<path fill="#f5f5f5" d="M10 9h1v1h-1z"/>
+<path fill="#ffd45e" d="M2 12h1v1h-1z"/>
+</svg>
