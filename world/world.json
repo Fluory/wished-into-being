@@ -30,12 +30,12 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..~~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,.~~~~~~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,,..~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,..~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,.~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~............,,,,,,,.~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,...~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,,,,,.~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~..........~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -155,7 +155,8 @@
     {"id":"w82","day":85,"kind":"object","name":"A red bauble","x":36,"y":27,"sprite":["................","................",".......kk.......","......k..k......",".......kk.......","......keek......",".....kkkkkk.....","....krrrrrrk....","...krwrrrrrrk...","...krwrrrrrrk...","...krrrrrrrrk...","...kwwwwwwwwk...","...krrrrrrrrk...","....krrrrrrk....",".....krrrrk.....","......kkkk......"]},
     {"id":"w83","day":86,"kind":"object","name":"A red stocking","x":47,"y":31,"sprite":["................","....kkkkkk......","....kwwwwk......","....kwwwwk......","....kkkkkk......","....krrrrk......","....krrrrk......","....krwrrk......","....krrrrk......","....krrrrk......","....krrrrkkkk...","....krrrrrrrrk..","....krrrrrrwrk..","....krrrrrrrrk..",".....krrrrrrk...","......kkkkkk...."]},
     {"id":"w84","day":87,"kind":"light","name":"A Christmas Eve star","x":38,"y":28,"sprite":["................",".......y........",".......y........","......yoy.......","..yyyyyoyyyyy...","...yyyoooyyy....","....yyyoyyy.....",".....yyyyy......","....yyy.yyy.....","....yy...yy.....","...yy.....yy....",".......uu.......",".......uu.......",".......uu.......",".......uu.......","......uuuu......"]},
-    {"id":"w85","day":88,"kind":"object","name":"A toy train","x":35,"y":30,"sprite":["................","................","................","................","................","..kk............","..kk............",".kkkk...kkkkk...",".krrk...krrrk...",".krrkkkkkrwrk...",".krrrrrrrrrrk...",".krrrrrrrrrrkk..",".kyrrrrrrrrrrk..",".kkkkkkkkkkkkk..","..kek.kek.kek...","..kkk.kkk.kkk..."]}
+    {"id":"w85","day":88,"kind":"object","name":"A toy train","x":35,"y":30,"sprite":["................","................","................","................","................","..kk............","..kk............",".kkkk...kkkkk...",".krrk...krrrk...",".krrkkkkkrwrk...",".krrrrrrrrrrk...",".krrrrrrrrrrkk..",".kyrrrrrrrrrrk..",".kkkkkkkkkkkkk..","..kek.kek.kek...","..kkk.kkk.kkk..."]},
+    {"id":"w86","day":89,"kind":"building","name":"A little igloo","x":25,"y":30,"sprite":["................","................","................","................","................",".....kkkkkk.....","....kwwewwwk....","...kwwwwwewwk...","..kwewwwwwwwwk..","..kwwwwewwwwek..",".kwwwewwkkkwwwk.",".kwwwwwkkkkkwwk.",".kewwwwkkkkkwek.",".kwwwewkkkkkwwk.",".kwwwwwkkkkkwwk.",".kkkkkkkkkkkkkk."]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -242,6 +243,7 @@
     {"day":85,"date":"2026-12-22","action":"bottle","element":"w82","title":"A red bauble","lore":"A shiny red bauble has rolled into the snow, and on clear nights it reflects every star above the island.","source":"claude","land":[[46,32],[41,25]]},
     {"day":86,"date":"2026-12-23","action":"bottle","element":"w83","title":"A red stocking","lore":"A red stocking with a white cuff hangs from a low branch, still empty, waiting patiently for tomorrow night.","source":"claude","land":[[39,24],[40,24]]},
     {"day":87,"date":"2026-12-24","action":"bottle","element":"w84","title":"A Christmas Eve star","lore":"On Christmas Eve a golden star rises on a wooden pole and shines so brightly that every corner of the island is warm.","source":"claude","land":[[47,29],[46,28]]},
-    {"day":88,"date":"2026-12-25","action":"bottle","element":"w85","title":"A toy train","lore":"On Christmas morning a little red toy train appears under the trees, and its tiny lamp glows as if it were ready to leave.","source":"claude","land":[[43,26],[47,28]]}
+    {"day":88,"date":"2026-12-25","action":"bottle","element":"w85","title":"A toy train","lore":"On Christmas morning a little red toy train appears under the trees, and its tiny lamp glows as if it were ready to leave.","source":"claude","land":[[43,26],[47,28]]},
+    {"day":89,"date":"2026-12-26","action":"bottle","element":"w86","title":"A little igloo","lore":"A small igloo of packed snow stands in a quiet corner, and inside it is always warmer than anyone expects.","source":"claude","land":[[42,25],[48,30]]}
   ]
 }
