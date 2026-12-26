@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 88** · 0 wishes granted for 0 people · 84 messages in a bottle · 189 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 89** · 0 wishes granted for 0 people · 85 messages in a bottle · 191 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w86.svg" width="40" height="40" alt=""> Day 89 · A little igloo
+
+<sub>26 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A small igloo of packed snow stands in a quiet corner, and inside it is always warmer than anyone expects.
 
 ### <img src="world/sprites/w85.svg" width="40" height="40" alt=""> Day 88 · A toy train
 
