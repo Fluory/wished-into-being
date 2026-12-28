@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 89** · 0 wishes granted for 0 people · 85 messages in a bottle · 191 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 91** · 0 wishes granted for 0 people · 86 messages in a bottle · 193 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w87.svg" width="40" height="40" alt=""> Day 91 · A woolly hat
+
+<sub>28 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> A red woolly hat with a white pompom sits on a fence post, keeping it warm until its owner comes back.
 
 ### <img src="world/sprites/w86.svg" width="40" height="40" alt=""> Day 89 · A little igloo
 
