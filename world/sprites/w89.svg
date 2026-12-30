@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="An hourglass">
+<path fill="#1b1330" d="M4 4h8v1h-8zM4 5h1v1h-1zM11 5h1v1h-1zM5 6h1v1h-1zM10 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM7 9h2v1h-2zM7 10h2v1h-2zM6 11h1v1h-1zM9 11h1v1h-1zM5 12h1v1h-1zM10 12h1v1h-1zM5 13h1v1h-1zM10 13h1v1h-1zM4 14h1v1h-1zM11 14h1v1h-1zM4 15h8v1h-8z"/>
+<path fill="#8b5a3c" d="M5 5h6v1h-6zM5 14h6v1h-6z"/>
+<path fill="#ffd45e" d="M7 8h2v1h-2zM8 11h1v1h-1zM7 12h2v1h-2zM6 13h4v1h-4z"/>
+</svg>

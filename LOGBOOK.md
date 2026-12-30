@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 92** · 0 wishes granted for 0 people · 87 messages in a bottle · 195 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 93** · 0 wishes granted for 0 people · 88 messages in a bottle · 197 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## December 2026
+
+### <img src="world/sprites/w89.svg" width="40" height="40" alt=""> Day 93 · An hourglass
+
+<sub>30 Dec 2026 · a message in a bottle from the islanders</sub>
+
+> An old hourglass stands on a stone, and its golden sand runs down slowly as the last days of the year pass by.
 
 ### <img src="world/sprites/w88.svg" width="40" height="40" alt=""> Day 92 · A snow shovel
 
