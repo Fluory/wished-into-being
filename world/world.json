@@ -33,9 +33,9 @@
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,.~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,.~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~............,,,,,,,...~~~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,..~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~",
-    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,,,,,,,,,,,,,,.~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,,..,,,,,,,,,,,.~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~...........~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~.,,,,,,,,,,,.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
@@ -159,7 +159,8 @@
     {"id":"w86","day":89,"kind":"building","name":"A little igloo","x":25,"y":30,"sprite":["................","................","................","................","................",".....kkkkkk.....","....kwwewwwk....","...kwwwwwewwk...","..kwewwwwwwwwk..","..kwwwwewwwwek..",".kwwwewwkkkwwwk.",".kwwwwwkkkkkwwk.",".kewwwwkkkkkwek.",".kwwwewkkkkkwwk.",".kwwwwwkkkkkwwk.",".kkkkkkkkkkkkkk."]},
     {"id":"w87","day":91,"kind":"object","name":"A woolly hat","x":32,"y":30,"sprite":["................","................","................",".......kk.......","......kwwk......","......kwwk......",".......kk.......",".....kkrrkk.....","....krrrrrrk....","...krrrrrrrrk...","...krrrrrrrrk...","..krrrrrrrrrrk..","..kkkkkkkkkkkk..","..kwrwrwrwrwrk..","..kwrwrwrwrwrk..","..kkkkkkkkkkkk.."]},
     {"id":"w88","day":92,"kind":"object","name":"A snow shovel","x":42,"y":31,"sprite":["................","......kkkk......","......kuuk......",".......uu.......",".......uu.......",".......uu.......",".......uu.......",".......uu.......",".......uu.......",".......uu.......","....kkkkkkkk....","....keeeeeek....","....kewwwwek....","....keeeeeek....","....keeeeeek....","....kkkkkkkk...."]},
-    {"id":"w89","day":93,"kind":"object","name":"An hourglass","x":48,"y":29,"sprite":["................","................","................","................","....kkkkkkkk....","....kuuuuuuk....",".....k....k.....",".....k....k.....","......kyyk......",".......kk.......",".......kk.......","......k.yk......",".....k.yy.k.....",".....kyyyyk.....","....kuuuuuuk....","....kkkkkkkk...."]}
+    {"id":"w89","day":93,"kind":"object","name":"An hourglass","x":48,"y":29,"sprite":["................","................","................","................","....kkkkkkkk....","....kuuuuuuk....",".....k....k.....",".....k....k.....","......kyyk......",".......kk.......",".......kk.......","......k.yk......",".....k.yy.k.....",".....kyyyyk.....","....kuuuuuuk....","....kkkkkkkk...."]},
+    {"id":"w90","day":94,"kind":"light","name":"A New Year's sparkler","x":46,"y":30,"sprite":["................","....y.....y.....","......y.y.......","...y...o...y....",".....yoyoy......","..y.oyyyyyo.y...",".....yoyoy......","...y...o...y....","......ye........","....y..e..y.....",".......e........",".......e........",".......e........",".......e........","......kek.......",".....kwwwk......"]}
   ],
   "days": [
     {"day":0,"date":"2026-09-28","action":"genesis","element":"w1","title":"A wishing well on a small island","lore":"Somebody has to make the first wish. The well is ready when you are.","source":"genesis"},
@@ -250,6 +251,7 @@
     {"day":89,"date":"2026-12-26","action":"bottle","element":"w86","title":"A little igloo","lore":"A small igloo of packed snow stands in a quiet corner, and inside it is always warmer than anyone expects.","source":"claude","land":[[42,25],[48,30]]},
     {"day":91,"date":"2026-12-28","action":"bottle","element":"w87","title":"A woolly hat","lore":"A red woolly hat with a white pompom sits on a fence post, keeping it warm until its owner comes back.","source":"claude","land":[[48,29],[41,24]]},
     {"day":92,"date":"2026-12-29","action":"bottle","element":"w88","title":"A snow shovel","lore":"A snow shovel leans by the path, and every morning the paths between the houses are already clear.","source":"claude","land":[[45,27],[46,27]]},
-    {"day":93,"date":"2026-12-30","action":"bottle","element":"w89","title":"An hourglass","lore":"An old hourglass stands on a stone, and its golden sand runs down slowly as the last days of the year pass by.","source":"claude","land":[[48,31],[47,32]]}
+    {"day":93,"date":"2026-12-30","action":"bottle","element":"w89","title":"An hourglass","lore":"An old hourglass stands on a stone, and its golden sand runs down slowly as the last days of the year pass by.","source":"claude","land":[[48,31],[47,32]]},
+    {"day":94,"date":"2026-12-31","action":"bottle","element":"w90","title":"A New Year's sparkler","lore":"On the last night of the year a sparkler stands in the snow and fizzes with golden light until the new year begins.","source":"claude","land":[[48,28],[49,30]]}
   ]
 }
