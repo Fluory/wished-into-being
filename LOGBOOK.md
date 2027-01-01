@@ -4,7 +4,16 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 94** · 0 wishes granted for 0 people · 89 messages in a bottle · 199 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 95** · 0 wishes granted for 0 people · 90 messages in a bottle · 201 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+
+## January 2027
+
+### <img src="world/sprites/w91.svg" width="40" height="40" alt=""> Day 95 · A four-leaf clover
+
+<sub>1 Jan 2027 · a message in a bottle from the islanders</sub>
+
+> On the first morning of the new year a four-leaf clover pushes up through the snow, small and green and lucky.
+
 
 ## December 2026
 
