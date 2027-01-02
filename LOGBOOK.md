@@ -4,9 +4,15 @@
 > ([ROUTINE.md](ROUTINE.md)). The single source of truth is [`world/world.json`](world/world.json);
 > this file is generated from it.
 
-**Day 95** · 0 wishes granted for 0 people · 90 messages in a bottle · 201 tiles of land · 0 stars still waiting · founded 28 Sep 2026
+**Day 96** · 0 wishes granted for 0 people · 91 messages in a bottle · 203 tiles of land · 0 stars still waiting · founded 28 Sep 2026
 
 ## January 2027
+
+### <img src="world/sprites/w92.svg" width="40" height="40" alt=""> Day 96 · A snowdrop
+
+<sub>2 Jan 2027 · a message in a bottle from the islanders</sub>
+
+> A single snowdrop bows its white head above the snow, the first small flower of the new year.
 
 ### <img src="world/sprites/w91.svg" width="40" height="40" alt=""> Day 95 · A four-leaf clover
 
